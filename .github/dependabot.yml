@@ -1,9 +1,8 @@
+# Config documentation: https://docs.github.com/ja/code-security/reference/supply-chain-security/dependabot-options-reference
+
 version: 2
 updates:
-  - package-ecosystem: "github-actions"
-    directory: "/"
+  - package-ecosystem: npm
+    directory: /
     schedule:
-      interval: "weekly"
-      day: "saturday"
-      time: "09:00"
-      timezone: "Asia/Tokyo"
+      interval: weekly
