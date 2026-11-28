@@ -193,7 +193,9 @@
 .inline-diff br + ins::before,
 .inline-diff br + del::before {
 	display: inline-block;
-	font: normal normal normal 1lh FontAwesome, sans-serif;
+	font:
+		normal normal normal 1lh FontAwesome,
+		sans-serif;
 	text-rendering: auto;
 	-webkit-font-smoothing: antialiased;
 	-moz-osx-font-smoothing: grayscale;
